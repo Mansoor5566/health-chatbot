@@ -5,7 +5,7 @@ using an open-weight LLM, with a three-layer safety pipeline.
 
 **🔗 Live demo:** [https://huggingface.co/spaces/mansoorh/health-chatbot]
 
-> ⚠️ Educational project. It provides general information only and is not
+> ⚠️ Practice project. It provides general information only and is not
 > medical advice.
 
 ## Objective
